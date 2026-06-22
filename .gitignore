@@ -4,4 +4,3 @@ cache/
 dist/
 .env
 typechain-types/
-.env.example
